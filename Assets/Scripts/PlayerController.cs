@@ -65,6 +65,7 @@ public class PlayerController : Controller
             //pass movement vector from inputAction into the pawns move and rotate functions
 
                 pawn.Move(new Vector2(x, z));
+                pawn.Rotate(new Vector3(x, 0, z));
 
         }
 
